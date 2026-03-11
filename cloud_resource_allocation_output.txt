@@ -1,0 +1,40 @@
+CLOUD RESOURCE ALLOCATION
+
+Available Resources:
+
+CPU -> Capacity: 100 Cost per unit: 5
+Memory -> Capacity: 200 Cost per unit: 3
+Storage -> Capacity: 500 Cost per unit: 2
+Bandwidth -> Capacity: 300 Cost per unit: 4
+
+User Tasks Requirements:
+
+Task1: {'CPU': 20, 'Memory': 50, 'Storage': 100, 'Bandwidth': 40}
+Task2: {'CPU': 30, 'Memory': 40, 'Storage': 120, 'Bandwidth': 50}
+Task3: {'CPU': 25, 'Memory': 30, 'Storage': 80, 'Bandwidth': 60}
+
+Allocation Process:
+
+Task1 allocated 20 units of CPU (Cost 100)
+Task1 allocated 50 units of Memory (Cost 150)
+Task1 allocated 100 units of Storage (Cost 200)
+Task1 allocated 40 units of Bandwidth (Cost 160)
+Task2 allocated 30 units of CPU (Cost 150)
+Task2 allocated 40 units of Memory (Cost 120)
+Task2 allocated 120 units of Storage (Cost 240)
+Task2 allocated 50 units of Bandwidth (Cost 200)
+Task3 allocated 25 units of CPU (Cost 125)
+Task3 allocated 30 units of Memory (Cost 90)
+Task3 allocated 80 units of Storage (Cost 160)
+Task3 allocated 60 units of Bandwidth (Cost 240)
+
+Final Allocation Plan:
+
+Task1 -> {'CPU': 20, 'Memory': 50, 'Storage': 100, 'Bandwidth': 40}
+Task2 -> {'CPU': 30, 'Memory': 40, 'Storage': 120, 'Bandwidth': 50}
+Task3 -> {'CPU': 25, 'Memory': 30, 'Storage': 80, 'Bandwidth': 60}
+
+Total Minimum Cost: 1935
+
+Time Complexity: O(n log n + nm)
+Execution Time: 0.000079 seconds
